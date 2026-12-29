@@ -3,8 +3,8 @@ module github.com/opencharly/plugin-privilege
 go 1.27.5
 
 require (
-	github.com/opencharly/sdk v0.2026360.249
-	github.com/opencharly/spec v0.2026360.201
+	github.com/opencharly/sdk v0.2026363.2046
+	github.com/opencharly/spec v0.2026363.2116
 )
 
 require (
