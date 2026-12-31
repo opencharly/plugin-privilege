@@ -1,7 +1,7 @@
 // Package privilege serves the capability type `privilege`: the rights of the administrator.
 //
 // cmd/serve starts the server as a process of its own. A charly binary that carries the plugin calls NewServer in
-// its own process (D-CORE-4, D-PROTO-3).
+// its own process.
 package privilege
 
 import (
@@ -9,7 +9,7 @@ import (
 	pb "github.com/opencharly/spec/proto"
 )
 
-// NewServer is the plugin's method-table server. The driver of the deployment grants the capability itself, so the type has no `bind` (D-ROLE-1).
+// NewServer is the plugin's method-table server. The driver of the deployment grants the capability itself (D-PRIVILEGE-2), so the type has no `bind`.
 func NewServer() pb.CharlyServer {
 	return sdk.NewTypeServer("github.com/opencharly/plugin-privilege", "privilege", nil)
 }
